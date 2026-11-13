@@ -1,0 +1,65 @@
+packages/web-ui/src/components/ui/DocumentView.tsx
+  s_30196314917b14::t_48e35b0267a676 1-160
+packages/web-ui/src/components/ui/ResultViewToggle.tsx
+  s_30196314917b14::t_ba5a0dc2d7ebbc 3,10-11,17-21,29-37,48-77
+packages/web-ui/src/hooks/useResultChartState.ts
+  s_30196314917b14::t_83681f5b118c99 5-7,12,18,28,54-56,58,74
+packages/web-ui/src/i18n/locales/de.json
+  s_30196314917b14::t_ecb05222dcec6d 2296,3270,3310-3316
+packages/web-ui/src/i18n/locales/en.json
+  s_30196314917b14::t_a255074acbf75c 2367,3403,3443-3449
+packages/web-ui/src/i18n/locales/es.json
+  s_30196314917b14::t_0419746d221f9c 2269,3204,3244-3250
+packages/web-ui/src/i18n/locales/fr.json
+  s_30196314917b14::t_d5d7ffe373cff8 2336,3346,3386-3392
+packages/web-ui/src/i18n/locales/it.json
+  s_30196314917b14::t_6d41831dcf7e3c 2356,3303,3343-3349
+packages/web-ui/src/i18n/locales/ja.json
+  s_30196314917b14::t_21fe402aa5191f 2307,3291,3331-3337
+packages/web-ui/src/i18n/locales/ko.json
+  s_30196314917b14::t_4f8057a2459b73 2264,3216,3263-3269
+packages/web-ui/src/i18n/locales/pt-BR.json
+  s_30196314917b14::t_053eed8c4e2add 2307,3317,3364-3370
+packages/web-ui/src/i18n/locales/ru.json
+  s_30196314917b14::t_c7b14fea8252cc 2319,3308,3348-3354
+packages/web-ui/src/i18n/locales/tl.json
+  s_30196314917b14::t_31554219e49aa9 2327,3289,3329-3335
+packages/web-ui/src/i18n/locales/vi.json
+  s_30196314917b14::t_3a3ebc867b7c8d 2338,3342,3382-3388
+packages/web-ui/src/i18n/locales/zh-TW.json
+  s_30196314917b14::t_2089cbfa989cfc 2346,3432,3472-3479
+packages/web-ui/src/i18n/locales/zh.json
+  s_30196314917b14::t_ed3ead33338c9c 2261,3212,3252-3258
+packages/web-ui/src/pages/Editor.tsx
+  s_30196314917b14::t_812c52028b17c7 135,179-180,660-673,675-677,1194,6352,6369,6394,6396-6397,6550,6575,6579,6646,6757-6763
+packages/web-ui/src/utils/documentView.ts
+  s_30196314917b14::t_0de4beae9a1757 1-61
+packages/web-ui/src/utils/resultChart.ts
+  s_30196314917b14::t_d223b374373bba 4
+packages/web-ui/tests/components/ui/DocumentView.test.tsx
+  s_30196314917b14::t_42587ae2064c7d 1-101
+packages/web-ui/tests/components/ui/ResultViewToggle.test.tsx
+  s_30196314917b14::t_06e2c4f5ca3d41 24-42
+packages/web-ui/tests/hooks/useResultChartState.test.ts
+  s_30196314917b14::t_bf434bd49772ab 27-46
+packages/web-ui/tests/setup.ts
+  s_30196314917b14::t_85393281f86e1e 185
+packages/web-ui/tests/utils/documentView.test.ts
+  s_30196314917b14::t_309d63f48a8416 1-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cec68d2e54a08653719586e9a3a0377c4d07e7e0",
+  "prompts": {},
+  "sessions": {
+    "s_30196314917b14": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e4f4129f7ffemOM1FTZ77UYGiX",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "Vinicius Correa <73285619+vinimcorrea@users.noreply.github.com>"
+    }
+  }
+}
