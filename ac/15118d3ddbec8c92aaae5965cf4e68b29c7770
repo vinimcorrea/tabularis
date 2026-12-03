@@ -1,0 +1,25 @@
+packages/web-ui/src/components/ui/TableToolbar.tsx
+  s_e5ee997070bac4::t_1245fa379c68af 33-37,80,111-116,158,161,183,194,222,241,285,300,306,362,436,517,535,561-562,587,614-618,685,710-714
+packages/web-ui/src/pages/Editor.tsx
+  s_e5ee997070bac4::t_ee59d1b66f9ea7 6493
+packages/web-ui/src/utils/extendedJson.ts
+  s_e5ee997070bac4::t_24bcee7d276702 103
+packages/web-ui/tests/components/ui/TableToolbar.test.tsx
+  s_e5ee997070bac4::t_1dbb59d602dfc3 227-293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ac15118d3ddbec8c92aaae5965cf4e68b29c7770",
+  "prompts": {},
+  "sessions": {
+    "s_e5ee997070bac4": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "75c441e0-ba3b-498d-8573-ba7e8cf55eec",
+        "model": "claude-opus-5.5"
+      },
+      "human_author": "Vinicius Correa <73285619+vinimcorrea@users.noreply.github.com>"
+    }
+  }
+}
